@@ -43,3 +43,7 @@ claude plugin marketplace update usage-band
 ```
 
 ardından açık sessionlarda `/reload-plugins`.
+
+## Lisans
+
+MIT — ayrıntılar için `LICENSE` dosyasına bakın.
